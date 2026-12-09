@@ -22,3 +22,6 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# โฟลเดอร์ทดลองของด่าน 1 ไม่ต้องส่งขึ้น GitHub
+playground
